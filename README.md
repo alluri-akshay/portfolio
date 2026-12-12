@@ -17,7 +17,7 @@ npm run dev -- --host 127.0.0.1
 
 The default preview is `http://localhost:3000/`. Use the URL printed by the
 server if that port is occupied. Keep the terminal running while inspecting
-the portfolio. The resume is served at `/Akshay-Alluri-Resume.pdf`.
+the portfolio. The resume is served at `/Alluri_Sri_Akshay_Satya_Srinivas_Resume.pdf`.
 
 ## Checks against the running development server
 

@@ -54,8 +54,8 @@ test("hero introduces the developer with a usable scene before hydration", async
 
 test("provides a real resume file and direct contact links", async () => {
   const html = await (await render()).text();
-  assert.match(html, /<a[^>]*href="\/Akshay-Alluri-Resume\.pdf"[^>]*download/);
-  const resume = await readFile(new URL("../public/Akshay-Alluri-Resume.pdf", import.meta.url));
+  assert.match(html, /<a[^>]*href="\/Alluri_Sri_Akshay_Satya_Srinivas_Resume\.pdf"[^>]*download/);
+  const resume = await readFile(new URL("../public/Alluri_Sri_Akshay_Satya_Srinivas_Resume.pdf", import.meta.url));
   assert.equal(resume.subarray(0, 5).toString(), "%PDF-");
   assert.match(html, /href="mailto:alluriakshay878@gmail\.com"/);
   assert.doesNotMatch(html, /href="tel:/);
