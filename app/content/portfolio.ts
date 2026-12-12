@@ -254,6 +254,7 @@ export const credentials: Credential[] = [
   { kind: "education", title: "B.Tech", fieldOfStudy: "Computer science and engineering", institution: "Pragati Engineering College", period: "2022 – 2026", result: "7.88 CGPA" },
   { kind: "education", title: "Intermediate", institution: "Narayana Junior College", period: "2020 – 2022", result: "79%" },
   { kind: "education", title: "Secondary school", institution: "Vivekananda Public School", period: "2020", result: "94%" },
+  { kind: "certification", title: "SAP Joule Studio Developer", institution: "SAP" },
   { kind: "certification", title: "Java certification", institution: "Infosys" },
   { kind: "certification", title: "Salesforce certified AI associate", institution: "Salesforce" },
   { kind: "certification", title: "SQL (intermediate)", institution: "HackerRank" },
